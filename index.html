@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlipayHK AI GreenRoute Mobile UI System</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="studio-shell">
+      <section class="hero-band">
+        <div class="hero-copy">
+          <p class="eyebrow">AlipayHK Super App Concept</p>
+          <h1>AI GreenRoute</h1>
+          <p>
+            A mobile UI system for an AI low-carbon lifestyle assistant in Hong
+            Kong, covering payments, refill stations, green routes, missions,
+            rewards, carbon receipts and measurable impact.
+          </p>
+        </div>
+        <div class="hero-metrics" aria-label="Design system summary">
+          <div>
+            <span>10</span>
+            <p>Mobile screens</p>
+          </div>
+          <div>
+            <span>25/35</span>
+            <p>Top type scale</p>
+          </div>
+          <div>
+            <span>92%</span>
+            <p>AI match demo</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="system-board" aria-label="UI component system">
+        <div class="section-heading">
+          <p class="eyebrow">UI System</p>
+          <h2>Tokens and reusable components</h2>
+        </div>
+        <div class="system-grid">
+          <article class="system-card">
+            <h3>Brand colors</h3>
+            <div class="swatch-grid" id="brand-swatches"></div>
+          </article>
+          <article class="system-card">
+            <h3>Typography</h3>
+            <div class="type-stack">
+              <p class="type-25">25/35 Dashboard Title</p>
+              <p class="type-21">21/29 Section Heading</p>
+              <p class="type-19">19/27 Card Title</p>
+              <p class="type-17">17/24 Body Highlight</p>
+              <p class="type-15">15/21 Body Text</p>
+              <p class="type-13">13/18 Meta Label</p>
+              <p class="type-11">11/16 Caption</p>
+            </div>
+          </article>
+          <article class="system-card">
+            <h3>Controls</h3>
+            <div class="component-demo">
+              <button class="btn btn-primary">Start Mission</button>
+              <button class="btn btn-secondary">View Route</button>
+              <button class="icon-btn" aria-label="Map"><span class="icon icon-map"></span></button>
+              <span class="chip chip-ai">Recommended by AI</span>
+              <span class="status-pill status-good">Available</span>
+              <div class="progress-track"><span style="width: 67%"></span></div>
+            </div>
+          </article>
+          <article class="system-card">
+            <h3>Map pins and bottom sheet</h3>
+            <div class="mini-map">
+              <span class="map-road road-a"></span>
+              <span class="map-road road-b"></span>
+              <span class="pin pin-blue" style="left: 24%; top: 28%"></span>
+              <span class="pin pin-green" style="left: 58%; top: 40%"></span>
+              <span class="pin pin-yellow" style="left: 72%; top: 68%"></span>
+              <div class="mini-sheet">
+                <strong>Mong Kok Community Water Station</strong>
+                <span>280m · 4 mins · +20 Green Points</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="screens-board" aria-label="Mobile screens">
+        <div class="section-heading">
+          <p class="eyebrow">Complete Screens</p>
+          <h2>AI GreenRoute mobile flow</h2>
+        </div>
+        <div class="phone-grid" id="screens"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
