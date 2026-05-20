@@ -38,6 +38,11 @@ const screens = [
           ${appTile("icon-bill", "Bills")}
           ${appTile("icon-reward", "Rewards")}
         </div>
+        ${aiEngine("GreenRoute AI layer", "Detects nearby refill opportunity from location, purchase timing and reward inventory.", [
+          ["300m", "Refill signal"],
+          ["4 min", "Walk time"],
+          ["20 pts", "Reward"],
+        ])}
         <div class="phone-card green-card mission-card">
           <span class="chip chip-cyan">New in AlipayHK</span>
           <h3>AI GreenRoute</h3>
@@ -58,6 +63,11 @@ const screens = [
     content: `
       ${topbar("AI GreenRoute", "Hi Justin, your green impact today", "J")}
       <div class="screen-stack">
+        ${aiEngine("Personal green agent", "AI predicts the most realistic action you can complete before your next purchase.", [
+          ["92%", "Mission fit"],
+          ["3:20 PM", "Best timing"],
+          ["Mong Kok", "Context"],
+        ])}
         <div class="metric-grid">
           ${metric("0.8kg", "Today CO2 Saved")}
           ${metric("320", "Green Points")}
@@ -72,6 +82,11 @@ const screens = [
         <div class="phone-card ai-suggestion">
           <span class="chip chip-ai"><span class="icon icon-ai"></span>AI Suggestion</span>
           <p>你平時下午會在旺角買飲品。附近有一個免費加水機，步行 4 分鐘即可到達。建議你帶水樽完成今日補水任務。</p>
+          <div class="decision-tags">
+            <span>Habit matched</span>
+            <span>Low effort</span>
+            <span>Reward live</span>
+          </div>
           <button class="btn btn-primary">View Route</button>
         </div>
         <div class="phone-card">
@@ -106,6 +121,7 @@ const screens = [
       </div>
       <div class="bottom-sheet">
         <div class="sheet-handle"></div>
+        <span class="chip chip-neo">AI nearest useful stop</span>
         <div class="sheet-row">
           <div>
             <p class="card-title">Mong Kok Community Water Station</p>
@@ -130,10 +146,11 @@ const screens = [
     content: `
       ${topbar("AI Green Route", "Choose the lowest-carbon way today", "AI")}
       <div class="screen-stack">
-        <div class="phone-card ai-suggestion">
-          <span class="chip chip-ai">Recommended by AI</span>
-          <p>Based on your location, time and past habits, walking is the best low-carbon option today.</p>
-        </div>
+        ${aiEngine("Route decision engine", "Based on your location, time and past habits, walking is the best low-carbon option today.", [
+          ["0.4kg", "Best saving"],
+          ["8 min", "Still practical"],
+          ["+30", "Highest points"],
+        ])}
         ${routeOption("Option A", "Walk", "8 mins", "CO2 saved: 0.4kg", "+30", true)}
         ${routeOption("Option B", "Public Transport", "5 mins", "CO2 saved: 0.2kg", "+15", false)}
         ${routeOption("Option C", "Taxi", "3 mins", "CO2 saved: 0kg", "No points", false)}
@@ -150,6 +167,10 @@ const screens = [
     content: `
       ${topbar("Today's Green Missions", "2 / 3 missions completed", "J")}
       <div class="screen-stack">
+        <div class="mission-orbit">
+          <span>AI plan</span>
+          <strong>Complete 1 more mission to keep a 5-day streak</strong>
+        </div>
         ${missionItem("icon-map", "Refill your bottle", "Find a nearby refill station", "+20 Green Points", "In progress", "blue")}
         ${missionItem("icon-pay", "Pay at an eco-friendly merchant", "Use AlipayHK at a low-carbon merchant", "+30 Green Points", "Not started", "gold")}
         ${missionItem("icon-route", "Choose a green route", "Walk or take public transport", "+15 Green Points", "Completed", "green")}
@@ -171,7 +192,7 @@ const screens = [
     content: `
       ${topbar("Low-carbon Merchant", "Use AlipayHK where green rewards are available", "J")}
       <div class="screen-stack">
-        <div class="phone-card green-card">
+        <div class="phone-card green-card merchant-hero">
           <span class="chip chip-cyan">Nearby offers</span>
           <h3 style="margin:10px 0 0;font-size:25px;line-height:35px;">Pay green, earn more</h3>
           <p class="card-subtitle">AI ranks merchants by distance, reusable-cup support, low-waste policy and reward value.</p>
@@ -202,6 +223,10 @@ const screens = [
       <div class="spacer-16"></div>
       <div class="phone-card">
         <span class="chip chip-ai"><span class="icon icon-receipt"></span>AI Carbon Receipt</span>
+        <div class="carbon-score">
+          <strong>A</strong>
+          <span>Low-carbon payment score</span>
+        </div>
         <div class="receipt-list">
           ${receiptRow("Used reusable cup", "Yes")}
           ${receiptRow("Walked to merchant", "Yes")}
@@ -226,6 +251,11 @@ const screens = [
     content: `
       ${topbar("My Green Impact", "Long-term progress and AI insights", "J")}
       <div class="screen-stack">
+        ${aiEngine("Impact intelligence", "AI turns payment and route behavior into measurable lifestyle progress.", [
+          ["8", "Bottles avoided"],
+          ["36", "Actions"],
+          ["HK$50", "Donation"],
+        ])}
         <div class="metric-grid">
           ${metric("12.8kg", "Total CO2 Saved")}
           ${metric("18", "Plastic Bottles Avoided")}
@@ -266,6 +296,11 @@ const screens = [
     content: `
       ${topbar("Use Your Green Points", "Rewards and community impact", "J")}
       <div class="screen-stack">
+        ${aiEngine("Best use of points", "AI estimates where your points create the most personal value or community impact today.", [
+          ["300 pts", "Best coupon"],
+          ["200 pts", "Best donation"],
+          ["High", "Impact fit"],
+        ])}
         <div class="tab-shell" role="tablist">
           <button class="tab-button active" data-tab="rewards">Rewards</button>
           <button class="tab-button" data-tab="donate">Donate</button>
@@ -288,9 +323,11 @@ const screens = [
     content: `
       ${topbar("Why AI recommends this?", "Transparent AI decision factors", "AI")}
       <div class="screen-stack">
-        <div class="phone-card">
-          <p class="card-title">This mission is recommended based on:</p>
-        </div>
+        ${aiEngine("Explainable AI", "This mission is recommended because it is nearby, easy to complete and aligned with your normal purchase behavior.", [
+          ["92%", "Confidence"],
+          ["Low", "Effort"],
+          ["High", "Reward fit"],
+        ])}
         <div class="reason-list">
           ${reason("Your current location")}
           ${reason("Nearby refill stations")}
@@ -374,6 +411,22 @@ function metric(value, label) {
 
 function quick(iconName, label) {
   return `<div class="quick-action"><span class="icon ${iconName}"></span><span>${label}</span></div>`;
+}
+
+function aiEngine(title, desc, signals) {
+  return `
+    <div class="ai-engine-card">
+      <div class="ai-engine-head">
+        <span class="chip chip-neo"><span class="icon icon-ai"></span>AI Agent Live</span>
+        <span class="ai-pulse">Model v2.4</span>
+      </div>
+      <h3>${title}</h3>
+      <p>${desc}</p>
+      <div class="signal-grid">
+        ${signals.map(([value, label]) => `<div><strong>${value}</strong><span>${label}</span></div>`).join("")}
+      </div>
+    </div>
+  `;
 }
 
 function legend(color, label) {
